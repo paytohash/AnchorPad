@@ -1,0 +1,29 @@
+installation:
+  version: 6.9.0
+  installDate: 2026-06-26T22:56:15.925Z
+  lastUpdated: 2026-06-26T22:56:15.925Z
+modules:
+  - name: core
+    version: 6.9.0
+    installDate: 2026-06-26T22:56:15.863Z
+    lastUpdated: 2026-06-26T22:56:15.924Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmm
+    version: 6.9.0
+    installDate: 2026-06-26T22:56:15.817Z
+    lastUpdated: 2026-06-26T22:56:15.925Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+ides:
+  - claude-code
+  - codex
+  - cursor
+  - github-copilot
+  - gemini
+  - antigravity
+  - kimi-code
+  - kiro
+  - opencode
